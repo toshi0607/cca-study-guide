@@ -17,8 +17,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6(@babel/core@7.29.17)(preact@11.2.0)(rollup@4.62.2)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))
       '@mcp-b/global':
-        specifier: 6.2.0
-        version: 6.2.0
+        specifier: 7.0.0
+        version: 7.0.0
       astro:
         specifier: ^7.4.14
         version: 7.4.14(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1)
@@ -746,20 +746,20 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@mcp-b/global@6.2.0':
-    resolution: {integrity: sha512-7WRtkFjDw0ZX/P+ByZ8OzJJwxnLf6LwPaX4+qE/GkYiXW2SJriky8YGMYp9f7Xc+zSd3Uan47Smbl/XG46nZZA==}
+  '@mcp-b/global@7.0.0':
+    resolution: {integrity: sha512-BOdY0beTHVdIpnUB2n1A2TQT6TJcW9mwqYHwhYerOXU7Oqvs3HDJVFoK/O5QQGZVU/UqKePLmFJQV/mKqGOltg==}
     engines: {node: '>=20'}
 
-  '@mcp-b/transports@6.2.0':
-    resolution: {integrity: sha512-VxwVffoCUYRF6J2ifm879vHODEie+vPf1BzcYFDBg3Oet17cCMAHwoIdDTAGhdD7VRgEfRE2EwXDVafXDuI5Tw==}
+  '@mcp-b/transports@7.0.0':
+    resolution: {integrity: sha512-8oB+sefNlro/CWv6mTOiRh1iLBRgxtvnhDxAlrprtNMSB9G7FMs83AbcXzQa6vwDPbooFH3oopuD/OMuvHC4vg==}
     engines: {node: '>=20'}
 
-  '@mcp-b/webmcp-polyfill@6.2.0':
-    resolution: {integrity: sha512-2RiEKz7ey89lbw+CCia1292RCi56lZIJiCIGvOQKGaOemU2Ljzs8ejYsqGFj+lLXXWo2lH4RN9beA/eBPG4BFA==}
+  '@mcp-b/webmcp-polyfill@7.0.0':
+    resolution: {integrity: sha512-Qin86+8L22KVrJSOce614PWqSWWfCvdoKjAr98bL91i2pizuhUfbLMrc3r4kljHtPoTwxrBOm1S2bmBgO2X+Uw==}
     engines: {node: '>=20'}
 
-  '@mcp-b/webmcp-ts-sdk@6.2.0':
-    resolution: {integrity: sha512-MJH+0jrxN9zKD85uzZW+EXlBwRS4/pm9YVHTFERH9NkBZlPDo/gIh+bgLsB02ACbVmAI7ehsMaLoHHa9R8hNBQ==}
+  '@mcp-b/webmcp-ts-sdk@7.0.0':
+    resolution: {integrity: sha512-NnXYbUFYFeWO8WcxKaSwbhTKgl9c7x6fGNUtpeVKjnjyM/p/0ZFmMs0PJf6VOj1LozZ8g6M+cgZQG2hIyC8g9g==}
     engines: {node: '>=20'}
 
   '@modelcontextprotocol/core@2.4.0':
@@ -1385,8 +1385,8 @@ packages:
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
 
-  '@w3c/webmcp-polyfill@0.1.0':
-    resolution: {integrity: sha512-FNzmob4B72T9cHDVODskyFjNi0JaZgcD1U0eFmuc2J4o3Lr5k1xabZ5rjw1AuvzgvdxRfvNr9FHUP9yG1s/StA==}
+  '@w3c/webmcp-polyfill@0.2.0':
+    resolution: {integrity: sha512-L1ZbvOuqD4zNpmwJn5YbFwAi+7hI2duqlfdDqftZcFkEPcN/nfnFCYuxPcmvCVdw9OSjQ+EZGiwkn9OgDOo3+A==}
 
   ajv-draft-04@1.0.0:
     resolution: {integrity: sha512-mv00Te6nmYbRp5DCwclxtt7yV/joXJPGS7nM+97GdxvuttCOfgI3K4U25zboyeX0O+myI8ERluxQe5wljMmVIw==}
@@ -2783,8 +2783,8 @@ packages:
   webdriver-bidi-protocol@1.0.1:
     resolution: {integrity: sha512-WXWs/aXF2a6Al1Z2/V/7Gp2oPZOAAmHjJOTmv4KCXRJ122IMj3tSSMc6a4q3K4QOmhQbse/Ahr+oTVJOU2dUiw==}
 
-  webmcp-types@0.1.10:
-    resolution: {integrity: sha512-U4GQ1RpJ0tqCUt2ALMV9Pnhi+hsy8L31f/Q1v4mLVhW64r5sYhh+2+SjP/Lq4/9jP33vZgNkuRZARJl65A/ZIg==}
+  webmcp-types@0.2.0:
+    resolution: {integrity: sha512-YPuBdkpZbmOKHwH00buRfqNfYWK9o85iL53dn9KLSBAzMPMFVQ3xwtBqKv855lPwlMwAoHFUm7ypreiTPgyrng==}
 
   when-exit@2.1.5:
     resolution: {integrity: sha512-VGkKJ564kzt6Ms1dbgPP/yuIoQCrsFAnRbptpC5wOEsDaNsbCB2bnfnaA8i/vRs5tjUSEOtIuvl9/MyVsvQZCg==}
@@ -3504,29 +3504,29 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mcp-b/global@6.2.0':
+  '@mcp-b/global@7.0.0':
     dependencies:
-      '@mcp-b/transports': 6.2.0
-      '@mcp-b/webmcp-polyfill': 6.2.0
-      '@mcp-b/webmcp-ts-sdk': 6.2.0
+      '@mcp-b/transports': 7.0.0
+      '@mcp-b/webmcp-polyfill': 7.0.0
+      '@mcp-b/webmcp-ts-sdk': 7.0.0
       '@modelcontextprotocol/server': 2.4.0
 
-  '@mcp-b/transports@6.2.0':
+  '@mcp-b/transports@7.0.0':
     dependencies:
       '@modelcontextprotocol/core': 2.4.0
       '@modelcontextprotocol/server': 2.4.0
 
-  '@mcp-b/webmcp-polyfill@6.2.0':
+  '@mcp-b/webmcp-polyfill@7.0.0':
     dependencies:
-      '@w3c/webmcp-polyfill': 0.1.0
-      webmcp-types: 0.1.10
+      '@w3c/webmcp-polyfill': 0.2.0
+      webmcp-types: 0.2.0
 
-  '@mcp-b/webmcp-ts-sdk@6.2.0':
+  '@mcp-b/webmcp-ts-sdk@7.0.0':
     dependencies:
-      '@mcp-b/webmcp-polyfill': 6.2.0
+      '@mcp-b/webmcp-polyfill': 7.0.0
       '@modelcontextprotocol/server': 2.4.0
       '@standard-schema/spec': 1.1.0
-      webmcp-types: 0.1.10
+      webmcp-types: 0.2.0
 
   '@modelcontextprotocol/core@2.4.0':
     dependencies:
@@ -4025,9 +4025,9 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  '@w3c/webmcp-polyfill@0.1.0':
+  '@w3c/webmcp-polyfill@0.2.0':
     dependencies:
-      webmcp-types: 0.1.10
+      webmcp-types: 0.2.0
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:
@@ -5425,7 +5425,7 @@ snapshots:
 
   webdriver-bidi-protocol@1.0.1: {}
 
-  webmcp-types@0.1.10: {}
+  webmcp-types@0.2.0: {}
 
   when-exit@2.1.5: {}
 
