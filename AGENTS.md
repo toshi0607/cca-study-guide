@@ -8,7 +8,7 @@
 
 Claude Certified Architect – Foundations（CCAR-F）の公開出題範囲を学ぶ非公式Web
 アプリ。Astro + Preact の静的サイトで、サーバー・ログイン・DBなし。進捗は
-ブラウザの localStorage のみに保存。pnpm / Node 22 / TypeScript / vitest / Playwright。
+ブラウザの localStorage のみに保存。pnpm / Node 24 / TypeScript / vitest / Playwright。
 
 ## 絶対的な制約（違反はレビュー以前に不可）
 
